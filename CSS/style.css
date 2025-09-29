@@ -1,0 +1,79 @@
+body {
+  margin: 30px;
+}
+
+#box {
+  width: 300px;
+  height: 300px;
+  background: url(../image/camera.png);
+}
+
+#box h2 {
+  background: rgb(255, 255, 255, 0.5);
+}
+
+#box2 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(#b9c941, #f06d06);
+}
+
+#box3 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(to left, red, green);
+}
+
+#box4 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(to right, red, green);
+}
+
+#box5 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(to bottom, red, green);
+}
+
+#box6 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(to top, red, green);
+}
+
+#box7 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(146deg, red, green);
+}
+
+#box8 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(146deg, red, green, yellow);
+}
+
+#box9 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(red, green, yellow, green);
+}
+
+#box12 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,1));
+}
+
+#box10 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(red, green);
+}
+
+#box11 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(red, green, yellow);
+}
